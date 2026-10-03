@@ -29,6 +29,8 @@ function scr_player_ghostdash_sprites(min_mag = 2.5)
 
 function scr_player_ghost()
 {
+	if (!islepper)
+	{
 	visible = true
 	image_speed = 0.35
 	ghosttimer++
@@ -325,6 +327,77 @@ function scr_player_ghost()
 		image_alpha = 0.5
 	else
 		image_alpha = 1
+}
+else
+{
+visible = true
+image_speed = 0.35
+ghosttimer++
+move_h = (key_right + key_left)
+move_v = (key_down - key_up)
+image_alpha = 1
+visible = true
+alarm[5] = -1
+alarm[6] = -1
+hsp = movespeed
+
+if hsp != 0
+xscale = sign(hsp)
+
+if ghostpepper == 0
+maxghostspeedL = 11
+if ghostpepper == 1
+maxghostspeedL = 12.5
+if ghostpepper == 2
+maxghostspeedL = 14
+if ghostpepper >= 3
+maxghostspeedL = 15.5
+
+if (lepperghostattack <= 0 && key_slap2)
+{
+lepperghostcharge = true
+}
+if lepperghostcharge && !grounded
+{
+sprite_index = spr_playerL_ghostcharge
+vsp = 0
+hsp = 0
+}
+if (!key_slap && lepperghostcount != 1 && (move_h != 0 || move_v != 0) && lepperghostattack <= 0 && lepperghostcharge)
+{
+lepperghostcharge = false
+ghostdash = true
+lepperghostcount -= 1
+movespeed = maxghostspeedL * move_h
+vsp = maxghostspeedL * move_v
+sprite_index = spr_ghostdash
+if move_v == 0 && move_h != 0
+lepperfloatghost = true
+lepperghostattack = 21
+}
+if sprite_index = spr_ghostdash && place_meeting(x+movespeed*xscale,y,obj_solid) && !place_meeting(x+movespeed*xscale,y,obj_ghostwall) && !place_meeting(x+movespeed*xscale,y,obj_destructibles) && !place_meeting(x+movespeed*xscale,y,obj_ghostblock)
+movespeed = Approach(movespeed, 0, .35)
+if lepperghostattack >= 0
+lepperghostattack--;
+if lepperfloatghost = true
+vsp = 0
+if grounded
+{
+lepperghostcount = 5
+lepperfloatghost = false
+if lepperghostattack <= 0 && !key_slap2
+{
+if key_slap
+sprite_index = spr_playerL_ghostidlecharge
+else
+sprite_index = spr_ghostidle
+ghostdash = false
+movespeed = Approach(movespeed, 0, .35)
+}
+}
+else if lepperghostattack <= 0
+lepperfloatghost = false
+}
 }
 
 function scr_player_ghostpossess()

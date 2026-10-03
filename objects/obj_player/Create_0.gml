@@ -68,6 +68,11 @@ lepperboostbuffer = 0;
 lepperbombthrow = false;
 lepperaim = 0;
 lepperkickbuffer = 0;
+lepperghostcount = 0;
+maxghostspeedL = 7;
+lepperghostattack = 12;
+lepperfloatghost = false;
+lepperghostcharge = false;
 
 lastroom_soundtest = room;
 lastroom_secretportalID = -4;

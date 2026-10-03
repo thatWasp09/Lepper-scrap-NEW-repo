@@ -45,6 +45,8 @@ for (var i = num; i > 0; i--)
 // tv
 if room != strongcold_endscreen
 {
+	if !obj_player.islepper
+	{
 	draw_sprite_ext(spr_tv_bgfinal, tv_bg_index, tv_x + collect_x, tv_y + collect_y + hud_posY, 1, 1, 0, c_white, alpha);
 	pattern_set(global.Base_Pattern_Color, sprite_index, image_index, image_xscale, image_yscale, patterntexture);
 	pal_swap_set(spr_palette, paletteselect, false);
@@ -85,6 +87,14 @@ if room != strongcold_endscreen
 	}
 	
 	pattern_reset();
+	}
+	    else
+    {
+        pattern_set(global.Base_Pattern_Color, sprite_index, image_index, image_xscale, image_yscale, patterntexture);
+        pal_swap_set(spr_palette, paletteselect, false);
+        draw_sprite_ext(spr_tv_lepper, -1, tv_x + collect_x, tv_y + collect_y + hud_posY, 1, 1, 0, c_white, alpha);
+        pattern_reset();
+    }
 }
 reset_shader_fix();
 

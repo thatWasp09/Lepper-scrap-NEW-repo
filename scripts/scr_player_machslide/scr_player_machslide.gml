@@ -49,14 +49,17 @@ function scr_player_machslide()
 		movespeed = 8;
 		state = states.mach2;
 	}
-	if (((floor(image_index) == image_number - 1 && sprite_index == spr_mach3boost) || sprite_index == spr_mach3boostfall) && grounded)
+	if ((floor(image_index) == image_number - 1 && sprite_index == spr_mach3boost) || sprite_index == spr_mach3boostfall && grounded)
 	{
 		if !launch
 		{
 			hsp = 0;
 			sprite_index = spr_mach4;
 			image_index = 0;
+			if sprite_index == spr_mach3boost
 			xscale *= -1;
+			else
+			xscale *= 1;
 			movespeed = 12;
 			state = states.mach3;
 		}

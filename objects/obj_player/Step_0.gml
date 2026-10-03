@@ -1116,9 +1116,9 @@ if (state == states.antigrav || state == states.rocket || state == states.rocket
 	grav = 0;
 else if state == states.barrel
 	grav = 0.6;
-else if (state == states.ghost || state == states.ghostpossess)
+else if (state == states.ghost && !islepper || state == states.ghostpossess)
 	grav = 0;
-else if boxxed
+else if (boxxed || state == states.ghost && islepper)
 	grav = 0.3;
 else if sprite_index == spr_jetpackstart2
 	grav = 0.4;
@@ -1463,3 +1463,6 @@ if (distance_to_object(obj_spike) < 500)
 }
 if floor(image_index) == image_number - 1 && sprite_index == spr_playerL_bosscutscene3
 sprite_index = spr_playerL_bosscutscene4
+var _NearMetalBlock = instance_nearest(x,y,obj_metalblock)
+if (place_meeting(x,y,_NearMetalBlock) || place_meeting(x+5,y,_NearMetalBlock) || place_meeting(x-5,y,_NearMetalBlock) || place_meeting(x,y+5,_NearMetalBlock) || place_meeting(x,y-5,_NearMetalBlock))
+instance_destroy(_NearMetalBlock)
