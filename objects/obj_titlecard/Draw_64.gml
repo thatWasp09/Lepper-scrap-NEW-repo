@@ -17,6 +17,15 @@ if start
 		}
 	}
 }
+
+if (fadein && obj_player1.islepper)
+{
+    var offsety = (sprite_get_height(spr_titlecardhandL) - (sprite_get_height(spr_titlecardhandL) * handscale)) / 2;
+    var offsetx = (sprite_get_width(spr_titlecardhandL) - (sprite_get_width(spr_titlecardhandL) * handscale)) / 2;
+    draw_sprite(spr_titlecardL, lepperindex, 0, 0);
+    draw_sprite_ext(spr_titlecardhandL, 0, handx + offsetx, 0 + offsety, handscale, handscale, 0, c_white, 1);
+}
+
 if !instance_exists(obj_fadeout)
 	draw_set_alpha(fadealpha);
 else

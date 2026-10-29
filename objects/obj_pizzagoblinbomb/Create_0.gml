@@ -1,6 +1,9 @@
 hsp = 0;
 vsp = 0;
 grav = 0.5;
+if obj_player.islepper
+countdown = 155;
+else
 countdown = 125;
 image_speed = 0.35;
 drop = true;

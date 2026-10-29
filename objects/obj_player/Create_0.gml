@@ -73,6 +73,7 @@ maxghostspeedL = 7;
 lepperghostattack = 12;
 lepperfloatghost = false;
 lepperghostcharge = false;
+lepperslopeboost = false;
 
 lastroom_soundtest = room;
 lastroom_secretportalID = -4;

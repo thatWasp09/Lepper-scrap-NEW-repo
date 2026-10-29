@@ -83,3 +83,6 @@ hand_index = 0;
 bar_surface = -4;
 barfill_x = 0;
 showtime_buffer = 0;
+leppertimer = 845;
+leppersprite = spr_tv_lepper
+lepperindex = 0

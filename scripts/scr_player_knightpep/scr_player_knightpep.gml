@@ -81,6 +81,17 @@ function scr_player_knightpep() //gml_Script_scr_player_knightpep
         }
         if (!jumpstop)
             vsp -= 0.2
+		
+		if key_slap2 && lepperslopeboost == false
+		{
+		lepperslopeboost = true;
+        movespeed = 10
+        with (instance_place(x, (y + 1), obj_slope))
+            other.xscale = (-sign(image_xscale))
+        state = states.knightpepslopes
+        sprite_index = spr_knightpepdownslope
+        slope_buffer = 20
+		}
     }
     var dj = true
     if (input_buffer_jump > 0 && vsp > 0 && can_jump && (sprite_index == spr_knightpepidle || sprite_index == spr_knightpepdowntrust || sprite_index == spr_knightpepland || sprite_index == spr_knightpepwalk || sprite_index == spr_knightpepfall))

@@ -15,3 +15,9 @@ with obj_gusbrickchase
 	fmod_event_instance_stop(snd, true);
 with obj_gusbrickfightball
 	alarm[1] = -1;
+
+handscale = 3;
+handx = 0;
+handshot = false;
+handspd = 6;
+lepperindex = random_range(0, sprite_get_number(spr_titlecardL) - 1);

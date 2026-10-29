@@ -1,5 +1,14 @@
 function scr_player_knightpepbump()
 {
+	if islepper
+	{
+	state = states.bump;
+	hsp = -xscale * 7;
+	vsp = -4;
+	sprite_index = spr_bump;
+	fmod_event_one_shot_3d("event:/sfx/pep/bumpwall", x, y);
+	lepperslopeboost = false;
+	}
 	alarm[5] = 2;
 	alarm[7] = 60;
 	hsp = -xscale * movespeed;

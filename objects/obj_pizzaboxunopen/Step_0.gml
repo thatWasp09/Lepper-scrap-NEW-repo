@@ -1,5 +1,5 @@
 var roomname = string_letters(room_get_name(room));
-if (place_meeting(x, y, obj_player) && sprite_index == spr_pizzaboxunopen)
+if (place_meeting(x, y, obj_player) && (sprite_index == spr_pizzaboxunopen || sprite_index == spr_toppincageL))
 {
 	global.combotime = 60;
 	fmod_event_one_shot("event:/sfx/misc/collecttoppin");
@@ -56,6 +56,7 @@ if (place_meeting(x, y, obj_player) && sprite_index == spr_pizzaboxunopen)
 			else
 				sprite_index = spr_toppinshroom_intro;
 		}
+		
 		if global.toppintotal < 5
 			obj_tv.message = "YOU NEED " + string(5 - global.toppintotal) + " MORE TOPPINS!";
 		if global.toppintotal == 5
@@ -79,6 +80,7 @@ if (place_meeting(x, y, obj_player) && sprite_index == spr_pizzaboxunopen)
 				sprite_index = spr_xmascheesetoppin_intro;
 			else
 				sprite_index = spr_toppincheese_intro;
+			leppertoppin = other.image_index;
 		}
 		instance_create(x, y, obj_taunteffect);
 		if global.toppintotal < 5
@@ -104,6 +106,7 @@ if (place_meeting(x, y, obj_player) && sprite_index == spr_pizzaboxunopen)
 				sprite_index = spr_xmastomatotoppin_intro;
 			else
 				sprite_index = spr_toppintomato_intro;
+			leppertoppin = other.image_index;
 		}
 		instance_create(x, y, obj_taunteffect);
 		if global.toppintotal < 5
@@ -129,6 +132,7 @@ if (place_meeting(x, y, obj_player) && sprite_index == spr_pizzaboxunopen)
 				sprite_index = spr_xmassausagetoppin_intro;
 			else
 				sprite_index = spr_toppinsausage_intro;
+			leppertoppin = other.image_index;
 		}
 		instance_create(x, y, obj_taunteffect);
 		if global.toppintotal < 5
@@ -154,6 +158,7 @@ if (place_meeting(x, y, obj_player) && sprite_index == spr_pizzaboxunopen)
 				sprite_index = spr_xmaspineappletoppin_intro;
 			else
 				sprite_index = spr_toppinpineapple_intro;
+			leppertoppin = other.image_index;
 		}
 		instance_create(x, y, obj_taunteffect);
 		global.heattime = 60;

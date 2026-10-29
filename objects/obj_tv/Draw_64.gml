@@ -87,14 +87,40 @@ if room != strongcold_endscreen
 	}
 	
 	pattern_reset();
+}
+	
+	if obj_player.islepper
+	{
+	pattern_set(global.Base_Pattern_Color, sprite_index, image_index, image_xscale, image_yscale, patterntexture);
+    pal_swap_set(spr_palette, paletteselect, false);
+    draw_sprite_ext(leppersprite, lepperindex, tv_x + collect_x, tv_y + collect_y + hud_posY, 1, 1, 0, c_white, alpha);
+    pattern_reset();
+	
+	lepperindex += .35
+	
+	if lepperindex = 7 && leppersprite = spr_tv_leppermouthopening
+	leppersprite = choose(spr_tv_leppermouthopen_1, spr_tv_leppermouthopen_2, spr_tv_leppermouthopen_3, spr_tv_leppermouthopen_4, spr_tv_leppermouthopen_5, spr_tv_leppermouthopen_6, spr_tv_leppermouthopen_7, spr_tv_leppermouthopen_8, spr_tv_leppermouthopen_9, spr_tv_leppermouthopen_10, spr_tv_leppermouthopen_11)
+	if lepperindex = 7 && leppersprite = spr_tv_leppermouthclosing
+	leppersprite = spr_tv_lepper
+	
+	if leppertimer >= 0
+	leppertimer--
+	else
+	{
+	lepperindex = 0
+	
+	if leppersprite = spr_tv_lepper
+	{
+	leppersprite = spr_tv_leppermouthopening
+	leppertimer = 135;
 	}
-	    else
-    {
-        pattern_set(global.Base_Pattern_Color, sprite_index, image_index, image_xscale, image_yscale, patterntexture);
-        pal_swap_set(spr_palette, paletteselect, false);
-        draw_sprite_ext(spr_tv_lepper, -1, tv_x + collect_x, tv_y + collect_y + hud_posY, 1, 1, 0, c_white, alpha);
-        pattern_reset();
-    }
+	if leppersprite = spr_tv_leppermouthopen_1 || leppersprite = spr_tv_leppermouthopen_2 || leppersprite = spr_tv_leppermouthopen_3 || leppersprite = spr_tv_leppermouthopen_4 || leppersprite = spr_tv_leppermouthopen_5 || leppersprite = spr_tv_leppermouthopen_6 || leppersprite = spr_tv_leppermouthopen_7 || leppersprite = spr_tv_leppermouthopen_8 || leppersprite = spr_tv_leppermouthopen_9 || leppersprite = spr_tv_leppermouthopen_10 || leppersprite = spr_tv_leppermouthopen_11
+	{
+	leppertimer = 845;
+	leppersprite = spr_tv_leppermouthclosing
+	}
+	}
+	}
 }
 reset_shader_fix();
 

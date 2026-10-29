@@ -179,4 +179,20 @@ if obj_player.state != states.gameover
 	draw_set_color(c_white);
 	if obj_player1.character == "V"
 		draw_text(200 + healthshake, 125 + healthshake, global.playerhealth);
+	
+	if obj_player.islepper
+	{
+	if global.collect <= 10
+	leppersprite = spr_pizzascoreL_1
+	if global.collect >= 10 && global.collect <= 100
+	leppersprite = spr_pizzascoreL_2
+	if global.collect >= 100 && global.collect <= 999
+	leppersprite = spr_pizzascoreL_3
+	if global.collect >= 1000 && global.collect <= 9999
+	leppersprite = spr_pizzascoreL_4
+	if global.collect >= 10000 && global.collect <= 99999
+	leppersprite = spr_pizzascoreL_5
+	
+	draw_sprite_ext(leppersprite, lepperindex, hud_xx, hud_yy - 25, 1, 1, 0, c_white, alpha);
+	}
 }

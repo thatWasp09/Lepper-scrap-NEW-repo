@@ -21,6 +21,7 @@ with other
 		state = states.normal;
 		sprite_index = spr_idle;
 		dir = xscale;
+		lepperslopeboost = false;
 		ghostdash = false;
 		ghostpepper = 0;
 		_transfo = true;

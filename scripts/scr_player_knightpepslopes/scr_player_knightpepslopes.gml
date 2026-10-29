@@ -41,10 +41,8 @@ function scr_player_knightpepslopes() //gml_Script_scr_player_knightpepslopes
             }
         }
     }
-    if (grounded && movespeed > 8 && islepper && move == (-xscale) && (!scr_slope()))
-        movespeed -= 0.65
-    else if ((grounded && movespeed < 14 && islepper && move != (-xscale) && (!scr_slope())) || movespeed < 8)
-        movespeed += 0.045
+    if (grounded && islepper && lepperslopeboost == false)
+        movespeed = Approach(movespeed, 0, .1);
     if (input_buffer_jump > 0)
     {
         if (can_jump || (!doublejump))
