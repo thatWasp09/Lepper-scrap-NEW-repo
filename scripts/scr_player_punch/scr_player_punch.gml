@@ -6,7 +6,7 @@ function scr_player_punch()
 		landAnim = true;
 		jumpstop = false;
 		image_speed = 0.4;
-		hsp = movespeed;
+		hsp = movespeed * xscale;
 		if move != 0
 		{
 			dir = move;

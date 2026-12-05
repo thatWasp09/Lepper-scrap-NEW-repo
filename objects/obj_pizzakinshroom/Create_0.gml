@@ -1,5 +1,6 @@
 event_inherited();
 
+alarm[0] = 1
 leppertoppin = 0;
 if obj_player.islepper
 {

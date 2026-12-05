@@ -38,8 +38,8 @@ spr_run_strongcold = spr_xmastomatotoppin_walk;
 if (leppertoppin = 3)
 {
 spr_intro = spr_toppinsausage_intro;
-spr_idle = spr_pepperman;
-spr_run = spr_pepperman;
+spr_idle = spr_toppinsausageL;
+spr_run = spr_toppinsausage_runL;
 spr_panic = spr_toppinsausage_panic;
 spr_taunt = spr_toppinsausage_taunt;
 spr_intro_strongcold = spr_xmassausagetoppin_intro;
@@ -48,11 +48,11 @@ spr_run_strongcold = spr_xmassausagetoppin_walk;
 }
 if (leppertoppin = 4)
 {
-spr_intro = spr_toppinsausage_intro;
+spr_intro = spr_toppinpineapple_intro;
 spr_idle = spr_pepperdoor;
 spr_run = spr_pepperdoor;
-spr_panic = spr_toppinsausage_panic;
-spr_taunt = spr_toppinsausage_taunt;
+spr_panic = spr_toppinpineapple_panic;
+spr_taunt = spr_toppinpineapple_taunt;
 spr_intro_strongcold = spr_xmassausagetoppin_intro;
 spr_idle_strongcold = spr_xmassausagetoppin_idle;
 spr_run_strongcold = spr_xmassausagetoppin_walk;

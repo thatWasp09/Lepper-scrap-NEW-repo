@@ -558,8 +558,8 @@ function scr_characterspr()
 		spr_fall = spr_playerL_fall
 		spr_fall2 = spr_player_fall2
 		spr_crouch = spr_playerL_crouch
-		spr_crouchjump = spr_playerN_crouchjump
-		spr_crouchfall = spr_playerN_crouchfall
+		spr_crouchjump = spr_playerL_crouchjump
+		spr_crouchfall = spr_playerL_crouchfall
 		spr_couchstart = spr_playerL_gocrouch
 		spr_bump = spr_playerN_bump
 		spr_land = spr_playerL_land
@@ -643,7 +643,7 @@ function scr_characterspr()
 		spr_machclimbwall = spr_playerN_climbwall
 		spr_dive = spr_playerL_dive
 		spr_machroll = spr_playerL_machroll
-		spr_hitwall = spr_playerN_mach3hitwall
+		spr_hitwall = spr_playerL_hitwall
 		spr_superjumpland = spr_playerN_Sjumpland
 		spr_walljumpstart = spr_playerL_walljumploop
 		spr_superjumpprep = spr_playerL_Sjumpstart

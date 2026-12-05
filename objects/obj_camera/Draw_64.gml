@@ -52,17 +52,18 @@ if obj_player.state != states.gameover
 	shader_set(global.Pal_Shader);
 	pal_swap_set(spr_heatmeter_palette, global.stylethreshold, false);
 	reset_shader_fix();
+	if !obj_player.islepper
 	draw_sprite_ext(spr_pizzascore, pizzascore_index, hud_xx, hud_yy, 1, 1, 0, c_white, alpha);
 	var _score = global.collect;
 	if global.coop
 		_score += global.collectN;
-	if _score >= global.crank
+	if _score >= global.crank && !obj_player.islepper
 		draw_sprite_ext(spr_pizzascore_pepper, pizzascore_index, hud_xx, hud_yy, 1, 1, 0, c_white, alpha);
-	if _score >= global.brank
+	if _score >= global.brank && !obj_player.islepper
 		draw_sprite_ext(spr_pizzascore_pepperoni, pizzascore_index, hud_xx, hud_yy, 1, 1, 0, c_white, alpha);
-	if _score >= global.arank
+	if _score >= global.arank && !obj_player.islepper
 		draw_sprite_ext(spr_pizzascore_olive, pizzascore_index, hud_xx, hud_yy, 1, 1, 0, c_white, alpha);
-	if _score >= global.srank
+	if _score >= global.srank && !obj_player.islepper
 		draw_sprite_ext(spr_pizzascore_shroom, pizzascore_index, hud_xx, hud_yy, 1, 1, 0, c_white, alpha);
 	var rx = hud_xx + 142;
 	var ry = hud_yy - 22;

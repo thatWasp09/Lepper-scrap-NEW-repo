@@ -40,6 +40,8 @@ if (instance_exists(baddieID) && place_meeting(x, y, obj_player) && obj_player.c
 					with other.baddieID
 						global.golfhit++;
 				}
+				if (!obj_player.islepper)
+				{
 				if (key_jump2 || input_buffer_jump > 0)
 				{
 					instance_create(x, y + 50, obj_stompeffect);
@@ -61,6 +63,7 @@ if (instance_exists(baddieID) && place_meeting(x, y, obj_player) && obj_player.c
 						jumpstop = true;
 						sprite_index = spr_stompprep;
 					}
+				}
 				}
 				if isgustavo
 				{

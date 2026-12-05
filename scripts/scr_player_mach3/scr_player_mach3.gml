@@ -268,7 +268,7 @@ function scr_player_mach3()
                 
                 if (islepper)
                     vsp = -17;
-				movespeed = abs(hsp);
+					
 				particle_set_scale(particle.highjumpcloud2, xscale, 1);
 				create_particle(x, y, particle.highjumpcloud2, 0);
 				if !ispeppino

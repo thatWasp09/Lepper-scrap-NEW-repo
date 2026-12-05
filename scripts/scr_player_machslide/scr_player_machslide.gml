@@ -45,6 +45,7 @@ function scr_player_machslide()
 	{
 		hsp = 0;
 		image_index = 0;
+		if sprite_index == spr_machslideboost
 		xscale *= -1;
 		movespeed = 8;
 		state = states.mach2;
@@ -56,10 +57,7 @@ function scr_player_machslide()
 			hsp = 0;
 			sprite_index = spr_mach4;
 			image_index = 0;
-			if sprite_index == spr_mach3boost
 			xscale *= -1;
-			else
-			xscale *= 1;
 			movespeed = 12;
 			state = states.mach3;
 		}
