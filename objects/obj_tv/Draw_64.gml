@@ -24,6 +24,9 @@ combofill_y = _cy;
 shader_set(global.Pal_Shader);
 pal_swap_set(spr_tv_combofillpalette, (!global.combodropped && global.prank_enemykilled) ? 2 : 1, false);
 draw_sprite(spr_tv_combobubblefill, combofill_index, combofill_x, combofill_y);
+if (obj_player1.islepper)
+pal_swap_set(spr_tv_combopalette, 2, false);
+else
 pal_swap_set(spr_tv_combopalette, (obj_player1.ispeppino && !global.swapmode) ? 0 : 1, false);
 lang_draw_sprite(spr_tv_combobubble, 0, _cx, _cy);
 

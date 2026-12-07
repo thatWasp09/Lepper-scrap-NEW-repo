@@ -28,36 +28,14 @@ spr_run_strongcold = spr_xmascheesetoppin_walk;
 }
 if (leppertoppin = 2)
 {
-spr_intro = spr_toppintomato_intro;
-spr_idle = spr_pepperman_idle;
-spr_run = spr_pepperman_idle;
-spr_panic = spr_toppintomato_panic;
-spr_taunt = spr_toppintomato_taunt;
+spr_intro = spr_toppinsausage_intro;
+spr_idle = spr_toppinsausageL;
+spr_run = spr_toppinsausage_runL;
+spr_panic = spr_toppinsausage_panicL;
+spr_taunt = spr_toppinsausage_tauntL;
 spr_intro_strongcold = spr_xmastomatotoppin_intro;
 spr_idle_strongcold = spr_xmastomatotoppin_idle;
 spr_run_strongcold = spr_xmastomatotoppin_walk;
-}
-if (leppertoppin = 3)
-{
-spr_intro = spr_toppinsausage_intro;
-spr_idle = spr_pepperman;
-spr_run = spr_pepperman;
-spr_panic = spr_toppinsausage_panic;
-spr_taunt = spr_toppinsausage_taunt;
-spr_intro_strongcold = spr_xmassausagetoppin_intro;
-spr_idle_strongcold = spr_xmassausagetoppin_idle;
-spr_run_strongcold = spr_xmassausagetoppin_walk;
-}
-if (leppertoppin = 4)
-{
-spr_intro = spr_toppinsausage_intro;
-spr_idle = spr_pepperdoor;
-spr_run = spr_pepperdoor;
-spr_panic = spr_toppinsausage_panic;
-spr_taunt = spr_toppinsausage_taunt;
-spr_intro_strongcold = spr_xmassausagetoppin_intro;
-spr_idle_strongcold = spr_xmassausagetoppin_idle;
-spr_run_strongcold = spr_xmassausagetoppin_walk;
 }
 }
 else

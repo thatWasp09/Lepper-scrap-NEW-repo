@@ -2,6 +2,8 @@ function scr_switchgustavo(set_state = true, skip_gloves = false)
 {
 	with obj_player1
 	{
+		if !islepper
+		{
 		if ispeppino
 		{
 			ratmount_movespeed = 8;
@@ -35,6 +37,23 @@ function scr_switchgustavo(set_state = true, skip_gloves = false)
 					image_index = 0;
 					state = states.animation;
 				}
+			}
+		}
+		}
+		else
+		{
+			gustavodash = 0;
+			ratmount_movespeed = 8;
+			isgustavo = false;
+			brick = false;
+			fmod_event_instance_release(snd_voiceok);
+			snd_voiceok = fmod_event_create_instance("event:/sfx/voice/ok");
+			if set_state
+			{
+				visible = true;
+				state = states.normal;
+				jumpAnim = false;
+				sprite_index = spr_player_idle;
 			}
 		}
 	}

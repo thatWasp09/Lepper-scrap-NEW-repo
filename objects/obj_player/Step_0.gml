@@ -1463,6 +1463,12 @@ if (distance_to_object(obj_spike) < 500)
 }
 if floor(image_index) == image_number - 1 && sprite_index == spr_playerL_bosscutscene3
 sprite_index = spr_playerL_bosscutscene4
-var _NearMetalBlock = (instance_nearest(x,y,obj_metalblock) || instance_nearest(x,y,obj_destructibles) || instance_nearest(x,y,obj_bigdestructibles))
+var _NearMetalBlock = instance_nearest(x,y,obj_metalblock);
 if (place_meeting(x,y,_NearMetalBlock) || place_meeting(x+5,y,_NearMetalBlock) || place_meeting(x-5,y,_NearMetalBlock) || place_meeting(x,y+5,_NearMetalBlock) || place_meeting(x,y-5,_NearMetalBlock))
-instance_destroy(_NearMetalBlock)
+instance_destroy(_NearMetalBlock);
+var _NearBlock = instance_nearest(x,y,obj_destructibles);
+if (place_meeting(x,y,_NearBlock) || place_meeting(x+5,y,_NearBlock) || place_meeting(x-5,y,_NearBlock) || place_meeting(x,y+5,_NearBlock) || place_meeting(x,y-5,_NearBlock))
+instance_destroy(_NearBlock);
+var _NearBigBlock = instance_nearest(x,y,obj_bigdestructibles);
+if (place_meeting(x,y,_NearBigBlock) || place_meeting(x+5,y,_NearBigBlock) || place_meeting(x-5,y,_NearBigBlock) || place_meeting(x,y+5,_NearBigBlock) || place_meeting(x,y-5,_NearBigBlock))
+instance_destroy(_NearBigBlock)

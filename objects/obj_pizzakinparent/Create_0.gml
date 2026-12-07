@@ -20,3 +20,5 @@ spr_run_strongcold = sprite_index;
 spr_idle_strongcold = sprite_index;
 xprev = x;
 yprev = y;
+leppertoppin = 0;
+lepperpal = 0;
